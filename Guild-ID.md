@@ -1,0 +1,1 @@
+Right click to your server icon and click **Copy ID**
